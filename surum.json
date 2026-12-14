@@ -1,7 +1,8 @@
 {
   "android": {
-    "version": "1.0.0",
-    "url": "https://github.com/ahmetunaluzun/kim-bilir-surumler/releases/download/v1.0.0/Kim-Bilir-1.0.0.apk",
-    "sha256": "774ce9d1525be235e709dd059ade53be08fa290f1e0be88ae40bd06fdf6a9d53"
+    "version": "1.0.1",
+    "url": "https://github.com/ahmetunaluzun/kim-bilir-surumler/releases/download/v1.0.1/Kim-Bilir-1.0.1.apk",
+    "sha256": "4cc6b4ab4fa5043ef5dc4ac9e6b3c0023f1f5ee579171c957a93ffa0bf3e6e99",
+    "notlar": "Telefon QR düzeltmesi ve uygulama içi güncelleme."
   }
 }

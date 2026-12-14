@@ -5,9 +5,10 @@ Kim Bilir?, aynı ağdaki telefonlarla oynanan bilgi yarışması oyunudur. Bu b
 ## Telefona indirme (Android)
 
 1. Telefondan şu adresi aç: https://github.com/ahmetunaluzun/kim-bilir-surumler/releases/latest
-2. `Kim-Bilir-1.0.0.apk` dosyasına dokun, indir.
+2. `Kim-Bilir-1.0.1.apk` dosyasına dokun, indir.
 3. Dosyayı açarken Android "bilinmeyen kaynaktan yükleme" izni isteyebilir; izin ver ve kur.
-4. Yeni sürüm çıkınca aynı adresten indirip üstüne kurabilirsin, verilerin korunur.
+4. Yeni sürüm çıkınca uygulama menüde haber verir; "İndir" ile aynı adresi açıp üstüne kurarsın, verilerin korunur.
+5. Not: 1.0.0 deneme imzalıydı. 1.0.1'e geçerken bir kez eski sürümü kaldırıp yeniden kurman gerekir; sonraki güncellemeler üstüne kurulur.
 
 Paket kimliği: `tr.kisisel.bilgi_yarismasi`
 
@@ -15,4 +16,4 @@ Paket kimliği: `tr.kisisel.bilgi_yarismasi`
 
 Burada yalnız kurulum dosyaları (APK) ve `surum.json` bulunur. Kaynak kod ayrı ve gizlidir.
 
-Son sürüm: 1.0.0, SHA-256: `774ce9d1525be235e709dd059ade53be08fa290f1e0be88ae40bd06fdf6a9d53`
+Son sürüm: 1.0.1, SHA-256: `4cc6b4ab4fa5043ef5dc4ac9e6b3c0023f1f5ee579171c957a93ffa0bf3e6e99`

@@ -1,6 +1,6 @@
-# Kim Bilir?
+# Bilgi Bende
 
-Kim Bilir?, aynı ağdaki telefonlarla oynanan bilgi yarışması oyunudur. Bu bir deneme sürümüdür.
+Bilgi Bende (eski adı Kim Bilir?), aynı ağdaki telefonlarla oynanan bilgi yarışması oyunudur. Bu bir deneme sürümüdür.
 
 ## Telefona indirme (Android)
 
@@ -9,6 +9,8 @@ Kim Bilir?, aynı ağdaki telefonlarla oynanan bilgi yarışması oyunudur. Bu b
 3. Dosyayı açarken Android "bilinmeyen kaynaktan yükleme" izni isteyebilir; izin ver ve kur.
 4. Yeni sürüm çıkınca uygulama menüde haber verir; "İndir" ile aynı adresi açıp üstüne kurarsın, verilerin korunur.
 5. Not: 1.0.0 deneme imzalıydı. 1.0.1'e geçerken bir kez eski sürümü kaldırıp yeniden kurman gerekir; sonraki güncellemeler üstüne kurulur.
+
+Not: Uygulama adı 1.0.2 sürümünden itibaren Bilgi Bende olarak görünür; 1.0.1 hâlâ eski adı gösterir. Depo adı şimdilik aynı.
 
 Paket kimliği: `tr.kisisel.bilgi_yarismasi`
 
